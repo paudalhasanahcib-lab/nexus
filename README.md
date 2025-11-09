@@ -1,0 +1,2 @@
+# nexus
+run nexus node
